@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+!.env.example
+!secrets.env.example
+previous/

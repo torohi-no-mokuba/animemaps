@@ -1,0 +1,28 @@
+{
+  "repo": "~/kota",
+  "branch": "main",
+  "remote": "origin",
+  "profile": "production",
+  "project": "auto",
+  "expected_project_id": "69a75951-c64a-45e6-a385-3cdca3f9d3a9",
+  "expected_bundle_id": "com.animemaps.app",
+  "expected_associated_domains": [
+    "applinks:animemaps.com"
+  ],
+  "require_motion_description": true,
+  "node_fallback": "22.23.1",
+  "eas_cli_fallback": "22.6.0",
+  "java_major": "17",
+  "android_api_level": "36",
+  "firebase_path": "~/bin/animemaps-build-config/google-services.json",
+  "minimum_free_gib": 10,
+  "command_timeout_seconds": 7200,
+  "open_log_window": true,
+  "show_build_summary": true,
+  "auto_merge_local_changes": true,
+  "motion_permission_text": "AnimeMaps uses motion activity data to support location-related features.",
+  "auto_fix_known_issues": true,
+  "open_git_diff_window": true,
+  "xcode_choice": "26.6",
+  "xcode_app_path": "auto"
+}

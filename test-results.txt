@@ -1,0 +1,17 @@
+AnimeMaps local build 1.0.17 validation
+Date: 2026-10-20
+
+PASS: Python syntax compile for build_control.py, animemaps_build.py, test_stop.py
+PASS: test_stop ControlUnitTests + RunnerUnitTests: 26 tests
+PASS: test_stop StopIntegrationTests: 19 tests (run in bounded groups)
+PASS: total stop/cancellation tests: 45 tests
+PASS: Xcode selection regression tests: 6 tests
+PASS: normal stop escalates an unresponsive worker + child without --force
+PASS: completed run with a still-live recorded build child is cleaned
+PASS: unrelated same-user process remains alive
+PASS: stale PID/start-time identity is never signalled
+PASS: completed IPA/source/secrets fixtures remain preserved by stop tests
+
+Environment note:
+The broader test_automation fixture has pre-existing Linux fixture failures in 1.0.16 at dynamic Node config parsing; the same baseline failure reproduces before this stop-only change. No full-suite PASS is claimed here.
+Real Mac Studio EAS/Xcode build cancellation remains to be verified on the user's machine.
